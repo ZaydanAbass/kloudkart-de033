@@ -1,0 +1,58 @@
+# ==========================================
+# Environment Variables & Secrets (CRITICAL)
+# ==========================================
+# Never commit actual database passwords or local configs
+.env
+.env.local
+*.env
+
+# ==========================================
+# Python Virtual Environments & Caches
+# ==========================================
+# Don't commit the massive venv folder or Python cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# ==========================================
+# Docker Volumes
+# ==========================================
+# If Docker creates local database data folders
+pgdata/
+postgres-data/
+*.pid
+
+# ==========================================
+# OS & Editor Junk
+# ==========================================
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code (Removes local connection settings/passwords)
+.vscode/
+*.code-workspace
+
+# ==========================================
+# Project Specific Outputs
+# ==========================================
+# Temporary files created by scripts (if any)
+/tmp/
+*.dump
+*.sql.gz
+final_schema.sql
+
+# Log files you might have generated during testing
+*.log
+Log of Fix.csv
+Log of fixing order status.csv
+
+
+kloud_kart_solution/data/*.csv
